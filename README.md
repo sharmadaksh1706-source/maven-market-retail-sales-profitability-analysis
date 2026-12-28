@@ -22,6 +22,30 @@ This project analyzes Maven Market's retail sales and profitability data using *
 * **DAX** — business measures, profitability calculations, and dynamic ranking logic.
 * **Git \& GitHub** — version control and project documentation.
 
+## AI-Assisted Workflow
+
+This project was developed using an AI-assisted learning and analytical workflow, with ChatGPT serving as a support tool throughout the development process.
+
+AI assistance was used for:
+
+Understanding business requirements and translating them into analytical questions.
+
+Learning and troubleshooting Power Query transformations.
+
+Understanding, developing, and reviewing DAX calculations.
+
+Reviewing analytical logic and checking assumptions.
+
+Identifying potential data-quality issues and analytical limitations.
+
+Improving business insights, recommendations, and project documentation.
+
+**My Role and Responsibility**
+
+AI was used as an assistant, not as a replacement for analytical work. I performed the data preparation, developed the Power BI data model and dashboard, tested calculations, evaluated findings, and made the final analytical decisions.
+
+The objective was to use AI to improve learning, problem-solving, and analytical productivity while developing the ability to independently understand and explain the work.
+
 ## Data Preparation \& Modelling
 
 The analysis uses the Maven Market sample retail dataset, supplied as multiple CSV tables.
@@ -162,11 +186,12 @@ maven-market-retail-sales-profitability-analysis
 │   ├── 02_Performance_Analysis.png
 │   └── 03_Business_Insights.png
 └── README.md
-```
 
 ## Conclusion
+This project demonstrates the application of Power BI, Power Query, and DAX to prepare, model, analyze, and communicate retail business performance.
 
-This project demonstrates the use of Power BI, Power Query, and DAX to prepare, model, analyze, and communicate retail performance data. It combines descriptive sales and profitability analysis with interactive reporting, while distinguishing findings supported by the data from questions that require additional information.
+Through an AI-assisted analytical workflow, I used ChatGPT as a learning and problem-solving partner while taking responsibility for data preparation, dashboard development, calculation validation, interpretation of results, and final analytical decisions.
 
+The project strengthened my understanding of business analysis, data modelling, DAX, data visualization, and responsible AI-assisted problem-solving.
 
-
+It also reinforced an important analytical principle: identifying performance patterns is only the first step; understanding their underlying causes requires further investigation and relevant business data.
