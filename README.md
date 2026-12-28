@@ -176,7 +176,7 @@ The current dataset identifies performance differences but does not explain thei
 * **Descriptive analysis:** the project identifies patterns and performance differences but does not establish their underlying causes.
 
 ## Repository Structure
-
+```text
 maven-market-retail-sales-profitability-analysis/
 │
 ├── Dashboard/
@@ -188,7 +188,7 @@ maven-market-retail-sales-profitability-analysis/
 │   └── 03_Business_Insights.png
 │
 └── README.md
-
+```
 ## Conclusion
 This project demonstrates the application of Power BI, Power Query, and DAX to prepare, model, analyze, and communicate retail business performance.
 
