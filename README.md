@@ -153,14 +153,14 @@ The current dataset identifies performance differences but does not explain thei
 
 ## Repository Structure
 
-```text
-maven-market-retail-sales-profitability-analysis/
+
+maven-market-retail-sales-profitability-analysis
 ├── Dashboard/
-│   └── Maven\_Market\_Retail\_Sales\_Profitability\_Analysis.pbix
+│   └── Maven_Market_Retail_Sales_Profitability_Analysis.pbix
 ├── Screenshots/
-│   ├── 01\_Executive\_Overview.png
-│   ├── 02\_Performance\_Analysis.png
-│   └── 03\_Business\_Insights.png
+│   ├── 01_Executive_Overview.png
+│   ├── 02_Performance_Analysis.png
+│   └── 03_Business_Insights.png
 └── README.md
 ```
 
@@ -168,7 +168,5 @@ maven-market-retail-sales-profitability-analysis/
 
 This project demonstrates the use of Power BI, Power Query, and DAX to prepare, model, analyze, and communicate retail performance data. It combines descriptive sales and profitability analysis with interactive reporting, while distinguishing findings supported by the data from questions that require additional information.
 
-## Dataset
 
-Maven Market sample retail dataset. The original CSV files are not included in this repository; refer to the dataset provider's terms and attribution requirements when obtaining or reusing the source data.
 
