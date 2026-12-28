@@ -177,14 +177,16 @@ The current dataset identifies performance differences but does not explain thei
 
 ## Repository Structure
 
-
-maven-market-retail-sales-profitability-analysis
+maven-market-retail-sales-profitability-analysis/
+│
 ├── Dashboard/
 │   └── Maven_Market_Retail_Sales_Profitability_Analysis.pbix
+│
 ├── Screenshots/
 │   ├── 01_Executive_Overview.png
 │   ├── 02_Performance_Analysis.png
 │   └── 03_Business_Insights.png
+│
 └── README.md
 
 ## Conclusion
