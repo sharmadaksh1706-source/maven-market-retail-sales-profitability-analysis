@@ -75,16 +75,16 @@ Key preparation steps included:
 
 ## Dashboard Pages
 
-### 1\. Executive Overview
+### 1. Executive Overview
 
 * Seven KPI cards: estimated sales, estimated cost, estimated gross profit, gross profit margin, units sold, returned units, and return-to-sales unit ratio.
 * Monthly estimated sales and gross profit trend.
 * Date slicer covering the full analysis period.
 * The date slicer is synchronized with the Performance Analysis page; the date selection is controlled from the Executive Overview page.
 
-!\[Executive Overview](Screenshot/01\_Executive\_Overview.png)
+![Executive Overview](Screenshot/01_Executive_Overview.png)
 
-### 2\. Performance Analysis
+### 2. Performance Analysis
 
 * Regional comparison of estimated sales and gross profit.
 * Store performance matrix.
@@ -100,13 +100,13 @@ Key preparation steps included:
 * Rankings respond to the selected date range.
 * Dense ranking means ties can result in more than 10 highlighted entries.
 
-!\[Performance Analysis](Screenshot/02\_Performance\_Analysis.png)
+![Performance Analysis](Screenshot/02_Performance_Analysis.png)
 
-### 3\. Business Insights, Recommendations \& Limitations
+### 3. Business Insights, Recommendations \& Limitations
 
 This page summarizes the main findings, management suggestions, additional information needed for further investigation, and limitations of the available dataset.
 
-!\[Business Insights](Screenshot/03\_Business\_Insights.png)
+![Business Insights](Screenshot/03_Business_Insights.png)
 
 ## Key Findings
 
