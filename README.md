@@ -82,7 +82,7 @@ Key preparation steps included:
 * Date slicer covering the full analysis period.
 * The date slicer is synchronized with the Performance Analysis page; the date selection is controlled from the Executive Overview page.
 
-!\[Executive Overview](Screenshots/01\_Executive\_Overview.png)
+!\[Executive Overview](Screenshot/01\_Executive\_Overview.png)
 
 ### 2\. Performance Analysis
 
@@ -100,13 +100,13 @@ Key preparation steps included:
 * Rankings respond to the selected date range.
 * Dense ranking means ties can result in more than 10 highlighted entries.
 
-!\[Performance Analysis](Screenshots/02\_Performance\_Analysis.png)
+!\[Performance Analysis](Screenshot/02\_Performance\_Analysis.png)
 
 ### 3\. Business Insights, Recommendations \& Limitations
 
 This page summarizes the main findings, management suggestions, additional information needed for further investigation, and limitations of the available dataset.
 
-!\[Business Insights](Screenshots/03\_Business\_Insights.png)
+!\[Business Insights](Screenshot/03\_Business\_Insights.png)
 
 ## Key Findings
 
